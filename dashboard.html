@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+    body{display:flex;justify-content:center;align-items:center;min-height:100vh;background:linear-gradient(135deg,#4facfe,#00f2fe)}
+    .container{background:#fff;padding:30px;border-radius:10px;max-width:600px;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+    h2{margin-bottom:15px;color:#333}
+    p{margin-bottom:20px;color:#555}
+    button, a.btn{
+      padding:10px 20px;
+      background:linear-gradient(135deg,#4facfe,#00f2fe);
+      color:#fff;
+      border:none;
+      border-radius:6px;
+      font-size:15px;
+      cursor:pointer;
+      text-decoration:none;
+      margin:5px;
+      display:inline-block;
+    }
+    button:hover, a.btn:hover{
+      background:linear-gradient(135deg,#00f2fe,#4facfe);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Welcome, User!</h2>
+  <p>This is your dashboard page.</p>
+  
+  <!-- Change Password Link -->
+  <a href="change-password.html" class="btn">Change Password</a>
+  
+  <!-- Logout Button -->
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script>
+  function logout() {
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>
